@@ -2,6 +2,9 @@
 
 > *Your smart digestive health companion, powered by AI and designed for people with gut sensitivities.*
 
+Killer feature:
+- https://github.com/Azure/gutwise-generate-menu
+
 ---
 
   ## Running the code
@@ -17,8 +20,6 @@ The app combines **meal tracking, AI-powered recommendations, and proactive push
 
 Our killer feature: **location-aware restaurant guidance**. GutWise detects where you are, shows safe / risky / avoid dishes based on your history, and checks in later to log symptoms—all with minimal friction.
 
-Additional features:
-- https://github.com/misantibanez/gutwise-generate-menu/tree/main 
 ---
 
 ## 🎯 Goals for MVP
@@ -38,5 +39,6 @@ Additional features:
 - **Database**: Azure CosmosDB (user profile)
 - **Privacy**: Microsoft Purview (planned)
 - **Analytics**: Microsoft Fabric (planned)
+
 
 ![alt text](/assets/image.png)
